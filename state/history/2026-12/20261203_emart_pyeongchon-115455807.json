@@ -1,0 +1,177 @@
+{
+ "flyer": {
+  "key": "emart_pyeongchon-115455807",
+  "store_id": "emart_pyeongchon",
+  "store_name": "이마트 평촌점",
+  "source": "kakao",
+  "title": "고래잇 행사 (12/3 ~ 12/6)",
+  "period": "고래잇 행사 (12/3 ~ 12/6)",
+  "link": "https://pf.kakao.com/_ZNRxnxj/115455807",
+  "channel_name": "이마트 평촌점",
+  "post_id": 115455807,
+  "post_ids": [
+   115455807,
+   115455708
+  ],
+  "date_key": "12.3|12.6",
+  "group": "12.3",
+  "pages": 3,
+  "sig": "99c23cb93784",
+  "reread": "",
+  "note": "이마트 평촌점 카카오톡 채널에 올라온 전단입니다."
+ },
+ "items": [
+  {
+   "name": "한우 등심 1등급",
+   "cat": "소고기",
+   "origin": "국산",
+   "storage": "냉장",
+   "seasoned": false,
+   "spec": "100g,냉장,국산",
+   "grams": 100,
+   "price": 7690,
+   "pct": 50,
+   "deal": "50% 카드할인",
+   "cond": "행사카드 결제 시",
+   "img": "text",
+   "_verdict": {
+    "level": "ok",
+    "rule": "한우 등심·채끝",
+    "unit_price": 7690.000000000001,
+    "basis": "100g"
+   }
+  },
+  {
+   "name": "한우 등심 1+등급",
+   "cat": "소고기",
+   "origin": "국산",
+   "storage": "냉장",
+   "seasoned": false,
+   "spec": "100g,냉장,국산",
+   "grams": 100,
+   "price": 8940,
+   "pct": 50,
+   "deal": "50% 카드할인",
+   "cond": "행사카드 결제 시",
+   "img": "text",
+   "_verdict": null
+  },
+  {
+   "name": "호주갈비 콤보팩 3종",
+   "cat": "소고기",
+   "origin": "호주산",
+   "storage": "모름",
+   "seasoned": false,
+   "spec": "300g팩 호주산소고기",
+   "grams": 300,
+   "price": 14900,
+   "deal": "5천원 할인",
+   "cond": "신세계포인트 적립 시",
+   "img": "text",
+   "_verdict": null
+  },
+  {
+   "name": "생굴",
+   "cat": "수산",
+   "origin": "국산",
+   "storage": "모름",
+   "seasoned": false,
+   "spec": "250g,봉,국산",
+   "grams": 250,
+   "price": 5490,
+   "pct": 50,
+   "deal": "50% 할인",
+   "cond": "신세계포인트 적립 시",
+   "img": "text",
+   "_verdict": {
+    "level": "ok",
+    "rule": "수산",
+    "unit_price": null,
+    "basis": null
+   }
+  },
+  {
+   "name": "광어 연어모둠회",
+   "cat": "수산",
+   "origin": "광어 국산, 연어 노르웨이산",
+   "storage": "모름",
+   "seasoned": false,
+   "spec": "360g,광어국산,연어노르웨이",
+   "grams": 360,
+   "price": 27986,
+   "pct": 30,
+   "deal": "30% 할인",
+   "cond": "신세계포인트 적립 시",
+   "img": "text",
+   "_verdict": null
+  },
+  {
+   "name": "고구마 무한담기",
+   "cat": "채소",
+   "origin": "국산",
+   "storage": "상온",
+   "seasoned": false,
+   "spec": "봉,국산",
+   "count": 1,
+   "count_unit": "봉",
+   "price": 6990,
+   "deal": "무한담기",
+   "img": "text",
+   "_verdict": null
+  },
+  {
+   "name": "햇부사 사과 골라담기(특)",
+   "cat": "과일",
+   "origin": "국산",
+   "storage": "상온",
+   "seasoned": false,
+   "spec": "특 8개, 국산",
+   "count": 8,
+   "count_unit": "개",
+   "price": 10000,
+   "deal": "골라담기",
+   "img": "text",
+   "_verdict": {
+    "level": "ok",
+    "rule": "사과",
+    "unit_price": 1250.0,
+    "basis": "count"
+   }
+  },
+  {
+   "name": "햇부사 사과 골라담기(대)",
+   "cat": "과일",
+   "origin": "국산",
+   "storage": "상온",
+   "seasoned": false,
+   "spec": "대 10개, 국산",
+   "count": 10,
+   "count_unit": "개",
+   "price": 10000,
+   "deal": "골라담기",
+   "img": "text",
+   "_verdict": {
+    "level": "great",
+    "rule": "사과",
+    "unit_price": 1000.0,
+    "basis": "count"
+   }
+  },
+  {
+   "name": "두마리 오븐구이 치킨",
+   "cat": "닭고기",
+   "origin": "국산",
+   "storage": "모름",
+   "seasoned": true,
+   "spec": "팩,계육,국산",
+   "count": 2,
+   "count_unit": "마리",
+   "price": 9980,
+   "deal": "5천원 카드할인",
+   "cond": "행사카드 결제 시",
+   "img": "text",
+   "_verdict": null
+  }
+ ],
+ "unread": []
+}
